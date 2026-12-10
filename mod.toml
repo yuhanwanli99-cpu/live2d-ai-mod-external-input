@@ -1,0 +1,8 @@
+schema = 2
+id = "external-input"
+name = "??????"
+version = "0.3.1"
+api_version = 1
+kind = "process"
+entry = "live2d-ai-mod-external-input.exe"
+protocol = "2"
